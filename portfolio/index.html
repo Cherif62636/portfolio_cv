@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel de Diallo Thierno cherif - Diplômé en Génie Informatique. Découvrez mes compétences en React, Node.js, Flutter, et bases de données.">
+    <title>Diallo Thierno cherif | Portfolio</title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fa-solid fa-code"></i> <span>Cherif.dev</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#accueil" class="nav-link active">Accueil</a>
+                <a href="#a-propos" class="nav-link">À propos</a>
+                <a href="#competences" class="nav-link">Compétences</a>
+                <a href="#projets" class="nav-link">Projets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="../cv/index.html" class="btn btn-primary nav-cv-btn">
+                    <i class="fa-solid fa-file-pdf"></i> Voir mon CV
+                </a>
+            </nav>
+            <div class="nav-actions">
+                <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Je suis <span class="highlight">Diallo Thierno cherif</span></h1>
+                <h2>Développeur Full Stack</h2>
+                <p class="hero-desc">
+                    Je suis diplômé de l'<strong>Institut Supérieur de Technologie de Mamou</strong>. Spécialisé dans le développement d'applications web,
+                    le développement mobile  et l'administration de bases de données.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projets" class="btn btn-primary btn-lg">
+                        Découvrir mes projets <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="../cv/index.html" class="btn btn-secondary btn-lg">
+                        <i class="fa-solid fa-file-invoice"></i> Consulter mon CV
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="../cherif_image.jpeg" alt="Diallo Thierno cherif" class="hero-photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="a-propos" class="section about-section">
+        <div class="section-container">
+            <h2 class="section-title"><span class="number">01.</span> À propos de moi</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Passionné de technologie depuis mon plus jeune âge,
+                        j'ai choisi de suivre des études approfondies en
+                        <strong>Génie Informatique</strong> à l'<strong>
+                        Institut Supérieur de Technologie de Mamou</strong>.
+                        J'y ai acquis de solides compétences théoriques et pratiques
+                        en développement de logiciels, conception de bases de données,
+                        et résolution de problèmes informatique.
+                    </p>
+                    <p>
+                        Aujourd'hui basé à Conakry, je suis un jeune diplômé ambitieux et rigoureux. N'ayant pas encore eu l'opportunité d'effectuer un stage formel ou de travailler en entreprise, j'ai compensé cela par un apprentissage personnel constant, la conception de projets académiques et le développement d'applications personnelles concrètes.
+                    </p>
+                </div>
+                <div class="about-info-box">
+                    <h3>Détails Personnels</h3>
+                    <ul class="info-list">
+                        <li>
+                            <strong>Nom Complet :</strong>
+                            <span>Diallo Thierno cherif</span>
+                        </li>
+                        <li>
+                            <strong>Université :</strong>
+                            <span>IST Mamou</span>
+                        </li>
+                        <li>
+                            <strong>Localisation :</strong>
+                            <span>Conakry, Guinée</span>
+                        </li>
+                        <li>
+                            <strong>Email :</strong>
+                            <span><a href="mailto:diallothiernocherif658@gmail.com">diallothiernocherif658@gmail.com</a></span>
+                        </li>
+                        <li>
+                            <strong>Téléphone :</strong>
+                            <span><a href="tel:+224626363179">+224 626 36 31 79</a></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="competences" class="section bg-alt skills-section">
+        <div class="section-container">
+            <h2 class="section-title"><span class="number">02.</span> Compétences clés</h2>
+            <p class="section-subtitle">
+                Voici un aperçu des technologies et des outils que j'utilise pour donner vie à des idées logicielles.
+            </p>
+            <div class="skills-grid">
+                <!-- Web Dev Card -->
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Développement Web & Logiciel</h3>
+                    <p>Développement de sites, d'applications web modernes, et de scripts avec Python.</p>
+                    <div class="tech-labels">
+                        <span class="label">HTML5</span>
+                        <span class="label">CSS3</span>
+                        <span class="label">Bootstrap</span>
+                        <span class="label">TailwindCSS</span>
+                        <span class="label">JavaScript</span>
+                        <span class="label">React</span>
+                        <span class="label">Node.js</span>
+                        <span class="label">Python</span>
+                    </div>
+                </div>
+
+                <!-- Mobile Dev Card -->
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>Développement Mobile</h3>
+                    <p>Création d'applications mobiles multiplateformes pour Android et iOS avec une base de code unique.</p>
+                    <div class="tech-labels">
+                        <span class="label">Flutter</span>
+                        <span class="label">Dart</span>
+                    </div>
+                </div>
+
+                <!-- Database Card -->
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Gestion de Données</h3>
+                    <p>Modélisation de bases de données, requêtage optimal et intégration dans des applications.</p>
+                    <div class="tech-labels">
+                        <span class="label">MySQL</span>
+                        <span class="label">PostgreSQL</span>
+                        <span class="label">Conception (UML/Merise)</span>
+                    </div>
+                </div>
+
+                <!-- Methods & Tools Card -->
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Méthodes & Outils</h3>
+                    <p>Gestion de projet agile, suivi de tâches, versioning de code et conception de systèmes.</p>
+                    <div class="tech-labels">
+                        <span class="label">Git</span>
+                        <span class="label">GitHub</span>
+                        <span class="label">Jira</span>
+                        <span class="label">Conception (UML/Merise)</span>
+                    </div>
+                </div>
+
+                <!-- Design, Vidéo & Outils Desktop Card -->
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-photo-film"></i></div>
+                    <h3>Design, Vidéo & Outils Desktop</h3>
+                    <p>Création graphique, montage vidéo et développement d'applications ou bases de données de bureau.</p>
+                    <div class="tech-labels">
+                        <span class="label">Photoshop</span>
+                        <span class="label">Filmora</span>
+                        <span class="label">Illustrator</span>
+                        <span class="label">WinDev</span>
+                        <span class="label">Access</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projets" class="section projects-section">
+        <div class="section-container">
+            <h2 class="section-title"><span class="number">03.</span> Mes Projets</h2>
+            <p class="section-subtitle">
+                Voici quelques-uns des projets sur lesquels j'ai travaillé durant mes études et mes travaux personnels.
+            </p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="Code Source"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="project-link" title="Démo en Direct"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card-body">
+                        <h3>Plateforme de Réservation Hôtelière</h3>
+                        <p class="project-text">
+                            Conception et développement d'une plateforme web (Projet Bafing-booking) pour la réservation de chambres d'hôtels et de résidences à Mamou afin de faciliter la réservation par les clients et la gestion des établissements hôteliers par les propriétaires.
+                        </p>
+                    </div>
+
+                    <div class="project-card-footer">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">TailwindCSS</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="Code Source"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="project-link" title="Démo en Direct"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Application Mobile de Rappels de Tâches</h3>
+                        <p class="project-text">
+                            Création d'une application Android & iOS permettant de programmer les évaluations et les examens par les professeurs avec un compte à rebours interactif.
+                        </p>
+                    </div>
+                    <div class="project-card-footer">
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Dart</span>
+                        <span class="tech-tag">Firebase</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="Code Source"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="project-link" title="Démo en Direct"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Site Web Vitrine & Portfolio</h3>
+                        <p class="project-text">
+                            Conception et développement d'un planificateur de tâches personnel (Todo List) interactif pour la gestion et l'organisation des activités.
+                        </p>
+                    </div>
+                    <div class="project-card-footer">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TailwindCSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt contact-section">
+        <div class="section-container">
+            <h2 class="section-title"><span class="number">04.</span> Me contacter</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Discutons de vos projets !</h3>
+                    <p>
+                        Je suis actuellement disponible pour un premier emploi, un stage professionnel ou des opportunités de freelance. Si mon profil vous intéresse ou si vous avez des questions, n'hésitez pas à m'écrire.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:diallothiernocherif658@gmail.com">diallothiernocherif658@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <a href="tel:+224626363179">+224 626 36 31 79</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Localisation</h4>
+                                <span>Conakry, Guinée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-box">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Votre Nom</label>
+                            <input type="text" id="name" name="name" required placeholder="Ex: Cherif Diallo">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Votre Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Ex: cherif.diallo@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Ex: Opportunité d'emploi">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Écrivez votre message ici..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Envoyer le message <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+                        <div id="form-alert" class="form-alert hide"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Diallo Thierno cherif. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
