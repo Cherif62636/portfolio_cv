@@ -53,36 +53,43 @@ document.addEventListener('DOMContentLoaded', () => {
         navObserver.observe(section);
     });
 
-    // 4. Contact Form Handling (Simulated Submit)
+    // 4. Contact Form Handling (EmailJS)
     if (contactForm) {
         contactForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            
-            // Get form values
+
             const name = document.getElementById('name').value;
             const email = document.getElementById('email').value;
             const subject = document.getElementById('subject').value;
             const message = document.getElementById('message').value;
 
-            // Simple validation check
             if (!name || !email || !subject || !message) {
                 showAlert("Veuillez remplir tous les champs obligatoires.", "error");
                 return;
             }
 
-            // Simulate sending message
             const submitBtn = contactForm.querySelector('button[type="submit"]');
             const originalBtnText = submitBtn.innerHTML;
-            
             submitBtn.disabled = true;
             submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Envoi en cours...';
 
-            setTimeout(() => {
-                showAlert(`Merci ${name}, votre message a bien été envoyé avec succès ! (Simulation)`, "success");
+            emailjs.send('service_fd115ja', 'template_wv3f1dg', {
+                from_name: name,
+                from_email: email,
+                subject: subject,
+                message: message
+            })
+            .then(() => {
+                showAlert(`Merci ${name}, votre message a bien été envoyé !`, "success");
                 contactForm.reset();
+            })
+            .catch(() => {
+                showAlert("Une erreur est survenue. Veuillez réessayer.", "error");
+            })
+            .finally(() => {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnText;
-            }, 1500);
+            });
         });
     }
 
